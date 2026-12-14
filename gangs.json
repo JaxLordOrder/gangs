@@ -1,19 +1,13 @@
-  
-[
-  {
+{
     "Grupo": 965796112,
     "MinRank": 1,
     "GangNome": "Tokyo Manji Gang",
-    "MaxHealth": 1000,
-    "Nome": {
-      "Letraakakakaka": [225, 255, 255],
-      "Borda": [0, 0, 0]
-    },
-    "Patente": {
-      "Letraakakakaka": [255, 255, 255],
-      "Borda": [0, 0, 0]
-    },
-    "Team": {
-      "Letraakakakaka": [255, 255, 255],
-      "Borda": [0, 0, 0]
-    },
+    "Geracao": 1,
+    "Sigla": "TMN",
+    "SiglaCor": [220, 70, 70],
+    "MaxHealth": 100,
+    "Nome":    { "Letra": [235, 245, 245], "Borda": [0, 0, 0] },
+    "Patente": { "Letra": [255, 215, 0],   "Borda": [0, 0, 0] },
+    "Team":    { "Letra": [220, 70, 70],   "Borda": [0, 0, 0] }
+  }
+]
